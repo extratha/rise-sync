@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "RiseSync",
+    "slug": "rise-sync",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0F1226"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.extratha.risesync",
+      "infoPlist": {
+        "UIBackgroundModes": ["bluetooth-central", "audio"],
+        "NSBluetoothAlwaysUsageDescription": "RiseSync connects to your wearable to detect heart rate and motion so it knows when you've already woken up.",
+        "NSHealthShareUsageDescription": "RiseSync reads heart rate and sleep data from Health to detect your wake state."
+      }
+    },
+    "android": {
+      "package": "com.extratha.risesync",
+      "permissions": [
+        "BLUETOOTH",
+        "BLUETOOTH_ADMIN",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "ACTIVITY_RECOGNITION",
+        "BODY_SENSORS",
+        "SCHEDULE_EXACT_ALARM",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#7C5CFC"
+        }
+      ]
+    ]
+  }
+}
